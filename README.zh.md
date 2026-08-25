@@ -41,7 +41,7 @@ pnpm dsh plugin --profile web add ../dsh-user-collapse
 仓库发布后，可以直接从 GitHub 安装：
 
 ```sh
-dsh plugin --profile web add github:<owner>/<repository>
+dsh plugin --profile web add github:hanliwy/dsh-user-collapse
 ```
 
 GitHub 源码安装需要把生成的 `client/client.js` 和 `lib/` 产物一起提交到仓库。包内的 `prepare` 脚本可以在安装环境允许执行包脚本时重新构建它们。

@@ -38,10 +38,10 @@ The package ships its built `lib/` and `client/` artifacts, so a local checkout 
 
 ### From GitHub
 
-After publishing the repository, install the checkout directly from GitHub:
+After publishing the repository, install it directly from GitHub:
 
 ```sh
-dsh plugin --profile web add github:<owner>/<repository>
+dsh plugin --profile web add github:hanliwy/dsh-user-collapse
 ```
 
 For a GitHub-hosted source install, keep the generated `client/client.js` and `lib/` artifacts in the repository. The package's `prepare` script can rebuild them when the install environment permits package scripts.
